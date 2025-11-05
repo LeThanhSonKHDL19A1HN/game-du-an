@@ -1,0 +1,1 @@
+tên nhân vật chính :
